@@ -1,0 +1,13 @@
+{
+  "name": "lab_collection_linux_docker_nodejs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab Sample Collection Identity Check using the FaceOnLive SDK",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "@fastify/multipart": "^8.3.0",
+    "@fastify/static": "^7.0.4",
+    "fastify": "^4.28.1"
+  }
+}
